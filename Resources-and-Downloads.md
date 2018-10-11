@@ -6,7 +6,7 @@ _Please feel free to add more material here (or email rebecca.defina@unimelb.edu
 
 Katrina Tjitayi and Sandra Lewis's 2011 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Tjitayi-Lewis_2011_children-Ernabella.pdf) Envisioning Lives at Ernabella
 
-Karina Lester et al's 2013 [Red Dirt Curriculum: Re-imagining Remote Education](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lester-etal_2013_Red-dirt-curriculum.pdf)
+Karina Lester et al's 2013 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lester-etal_2013_Red-dirt-curriculum.pdf) Red Dirt Curriculum: Re-imagining Remote Education
 
 Sam Osborne's 2013 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/AJIE%20MindMatters%20paper.pdf) Kulintja Nganampa Maa-kunpuntjaku (Strengthening Our Thinking): Place-
 Based Approaches to Mental Health and Wellbeing in Anangu Schools
@@ -26,7 +26,7 @@ Rueben Burton and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-chi
 
 [APY Lands: Tjungungku Kuranyukutu Palyantjaku’s communication strategy](https://github.com/RebeccaDefina/APY-children-language/blob/master/APY%20Lands_%20Tjungungku%20Kuranyukutu%20Palyantjaku%E2%80%99s%20communication%20strategy.pdf)
 
-Tess Lea et al's 2008 [report](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lea-etal_2008_Anangu-education.pdf) Excellence or exit: Ensuring Anangu futures through education 
+[Tess Lea et al's 2008 report Excellence or exit: Ensuring Anangu futures through education](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lea-etal_2008_Anangu-education.pdf)  
 
 [Langford Ernabella BCP Report, 2009](https://github.com/RebeccaDefina/APY-children-language/blob/master/bcp_pukatja.pdf)
 
@@ -48,11 +48,11 @@ Cliff Goddard's [Grammar of Yankunytjatjara](https://github.com/RebeccaDefina/AP
 
 David Rose's [Functional Grammar style grammar of Pitjantjatjara](https://github.com/RebeccaDefina/APY-children-language/blob/master/Rose_2001_Pitjantjatjatjara-Functional-Grammar.pdf)
 
-Brian Clive Devlin, Samantha Disbray, and Nancy Regine Friedman Devlin's History of bilingual education in the Northern Territory: People, programs and policies [Book](https://github.com/RebeccaDefina/APY-children-language/blob/master/Disbray_2017_history-bilingual-education.pdf)
+Brian Clive Devlin, Samantha Disbray, and Nancy Regine Friedman Devlin's book [History of bilingual education in the Northern Territory: People, programs and policies](https://github.com/RebeccaDefina/APY-children-language/blob/master/Disbray_2017_history-bilingual-education.pdf)
 
 Sam Osborne's 2016 [PhD thesis](https://github.com/RebeccaDefina/APY-children-language/blob/master/Osborne_2016-thesis.pdf) Staging standpoint dialogue in tristate education: privileging Anangu voices
 
-Carmel O'Shannessy and Samantha Disbray's [presentation](https://github.com/RebeccaDefina/APY-children-language/blob/master/Warlpiri-language-programs_OShannessy-Disbray.pptx) on Warlpiri bilingual school programs
+Carmel O'Shannessy and Samantha Disbray's [presentation on Warlpiri bilingual school programs](https://github.com/RebeccaDefina/APY-children-language/blob/master/Warlpiri-language-programs_OShannessy-Disbray.pptx)
 
 **Videos**
 
@@ -62,6 +62,6 @@ Karina Lester and Sam Osborne's [lecture](https://arts.unimelb.edu.au/indiglang/
 
 **Resources**
 
-Carmel O'Shannessy's [collection](http://www-personal.umich.edu/~carmelos/methodologies.html) of picture books
+Carmel O'Shannessy's [collection of picture books](http://www-personal.umich.edu/~carmelos/methodologies.html) 
 
 [WePublish app](http://wepublish.net.au/wepublish-app/) for making small books you can cut and fold
