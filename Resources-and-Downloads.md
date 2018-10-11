@@ -4,9 +4,9 @@ _Please feel free to add more material here (or email rebecca.defina@unimelb.edu
 
 **Articles**
 
-Guenther, J., Bat, M., & Osborne, S. (2014). Red dirt thinking on remote educational advantage Australian and International Journal of Rural Education, 24(1), 51-67.
+Guenther, J., Bat, M., & Osborne, S. (2014). [Red dirt thinking on remote educational advantage](https://github.com/RebeccaDefina/APY-children-language/blob/master/AIJRE2014V024N01_051.pdf) Australian and International Journal of Rural Education, 24(1), 51-67.
 
-Guenther, J., Disbray, S., Benveniste, T., & Osborne, S. (2017). 'Red Dirt’ schools and pathways into higher education. In J. Frawley, S. Larkin, & J. Smith (Eds.), Indigenous pathways, transitions and participation in higher education: From policy to practice (pp. 251-270). Singapore: Springer.
+Guenther, J., Disbray, S., Benveniste, T., & Osborne, S. (2017). ['Red Dirt’ schools and pathways into higher education](https://github.com/RebeccaDefina/APY-children-language/blob/master/49360_Guenther%20et%20al_2017_chapter.pdf). In J. Frawley, S. Larkin, & J. Smith (Eds.), Indigenous pathways, transitions and participation in higher education: From policy to practice (pp. 251-270). Singapore: Springer.
 
 Guenther, J., Disbray, S., & Osborne, S. (2014). Digging up the (red) dirt on education: one shovel at a time. Journal of Australian Indigenous Issues (Special Edition), 17(4), 40-56.
 
@@ -20,41 +20,39 @@ Guenther, J., Halsey, J., & Osborne, S. (2015). From paradise to beyond: Geograp
 
 Guenther, J., McRae-Williams, E., Osborne, S., & Williams, E. (2018). Decolonising colonial education researchers in 'near remote' parts of Australia. In G. Vass, J. Maxwell, S. Rudolph, & K. Gulson (Eds.), The relationality of race in education research (pp. 108-119). New York: Taylor & Francis.
 
-Guenther, J., Milgate, G., Perrett, B., Benveniste, T., Osborne, S., & Disbray, S. (2016). Boarding schools for remote secondary Aboriginal learners in the Northern Territory. Smooth transition or rough ride? Paper presented at the AARE (Australian Association for Research in Education), Melbourne. https://www.academia.edu/30190480/Boarding_schools_for_remote_secondary_Aboriginal_learners_in_the_Northern_Territory._Smooth_transition_or_rough_ride
+Guenther, J., Milgate, G., Perrett, B., Benveniste, T., Osborne, S., & Disbray, S. (2016). Boarding schools for remote secondary Aboriginal learners in the Northern Territory. Smooth transition or rough ride? Paper presented at the AARE (Australian Association for Research in Education), Melbourne. 
 
-Guenther, J., Osborne, S., Arnott, A., & McRae-Williams, E. (2015). Hearing the voice of remote Aboriginal and Torres Strait Islander training stakeholders using research methodologies and theoretical frames of reference. Race Ethnicity and Education. doi:http://dx.doi.org/10.1080/13613324.2015.1110294
+Guenther, J., Osborne, S., Arnott, A., & McRae-Williams, E. (2015). Hearing the voice of remote Aboriginal and Torres Strait Islander training stakeholders using research methodologies and theoretical frames of reference. Race Ethnicity and Education. 
 
-Katrina Tjitayi and Sandra Lewis's 2011 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Tjitayi-Lewis_2011_children-Ernabella.pdf) Envisioning Lives at Ernabella
+Tjitayi, Katrina and Sandra Lewis (2011) [Envisioning Lives at Ernabella](https://github.com/RebeccaDefina/APY-children-language/blob/master/Tjitayi-Lewis_2011_children-Ernabella.pdf) 
 
-Karina Lester et al's 2013 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lester-etal_2013_Red-dirt-curriculum.pdf) Red Dirt Curriculum: Re-imagining Remote Education
+Lester, Karina et al (2013) [Red Dirt Curriculum: Re-imagining Remote Education](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lester-etal_2013_Red-dirt-curriculum.pdf) 
 
 Minutjukur, M., Patterson, V., Anderson, S., Gibson, F., Kitson, M., Martin, B., . . . Larry, R. (2014). Voices from the 'Red Dirt' on Education. Journal of Australian Indigenous Issues (Special Edition - Red Dirt Research in Remote Australia), 17(4), 158-163.
 
-Sam Osborne's 2013 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/AJIE%20MindMatters%20paper.pdf) Kulintja Nganampa Maa-kunpuntjaku (Strengthening Our Thinking): Place-Based Approaches to Mental Health and Wellbeing in Anangu Schools
+Osborne, Sam (2013) [Kulintja Nganampa Maa-kunpuntjaku (Strengthening Our Thinking): Place-Based Approaches to Mental Health and Wellbeing in Anangu Schools](https://github.com/RebeccaDefina/APY-children-language/blob/master/AJIE%20MindMatters%20paper.pdf) 
 
-Osborne, S. (2014). Between the bookends: what else matters other than attendance and economic development in remote education? . [Paper](http://www.crc-rep.com.au/resource/OsborneS_AEUPresentationFeb2014.pdf) presented at the Australian Education Union Federal Conference, Melbourne.
+Osborne, S. (2014). [Between the bookends: what else matters other than attendance and economic development in remote education?](http://www.crc-rep.com.au/resource/OsborneS_AEUPresentationFeb2014.pdf) presented at the Australian Education Union Federal Conference, Melbourne.
 
-Osborne, S. (2017). Staging standpoint dialogue in tristate education: privileging Anangu voices. (PhD), Victoria University, Melbourne. Retrieved from vuir.vu.edu.au/32634/1/OSBORNE%20Samuel%20-%20Thesis.pdf
+Osborne, S. (2017). [Staging standpoint dialogue in tristate education: privileging Anangu voices. (PhD)](https://github.com/RebeccaDefina/APY-children-language/blob/master/Osborne_2016-thesis.pdf), Victoria University, Melbourne.
 
-Sam Osborne's 2015 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Families%20as%20Foundation%20UNESCO.pdf) Families as foundation:Anangu perspectives on what else matters in remote education
+Sam Osborne's 2015 [Families as foundation:Anangu perspectives on what else matters in remote education](https://github.com/RebeccaDefina/APY-children-language/blob/master/Families%20as%20Foundation%20UNESCO.pdf) 
 
-Osborne, S. (2015). Learning from Anangu histories: Population centralisation and decentralisation influences and the provision of schooling in tri-state remote communities. The Australian Journal of Indigenous Education, 44(Special Issue 02), 127-138. doi:10.1017/jie.2015.17
+Osborne, S. (2015). Learning from Anangu histories: Population centralisation and decentralisation influences and the provision of schooling in tri-state remote communities. The Australian Journal of Indigenous Education, 44(Special Issue 02), 127-138.
 
-Osborne, S. (2015). Power and Pedagogy in remote Aboriginal and Torres Strait Islander education- why families and communities matter in pursuing educational justice. [Paper](https://nintione.com.au/resource/Osborne_PowerAndPedagogy_RES_27Nov15.pdf) presented at the RES Lecture Series #11, Magill Campus, UniSA. 
+Osborne, S. (2015). [Power and Pedagogy in remote Aboriginal and Torres Strait Islander education- why families and communities matter in pursuing educational justice.](https://nintione.com.au/resource/Osborne_PowerAndPedagogy_RES_27Nov15.pdf) presented at the RES Lecture Series #11, Magill Campus, UniSA. 
 
 Osborne, S. (2016). Cultural capacity and development; the case for flexible, interdisciplinary research in remote Aboriginal and Torres Strait Island communities. Learning Communities: International journal of learning in social contexts, 19(Special Issue - Synthesis and integration writing from the Cooperative Research Centre for Remote Economic Participation), 46-63.
 
-Osborne, S. (2017). Kulini: Framing ethical listening and power-sensitive dialogue in remote Aboriginal education and research. Learning Communities: International journal of learning in social contexts, 22(Special Issue: Decolonising Research Practices), 26-37. doi:10.18793/LCJ2017.22.04
+Osborne, S. (2017). Kulini: Framing ethical listening and power-sensitive dialogue in remote Aboriginal education and research. Learning Communities: International journal of learning in social contexts, 22(Special Issue: Decolonising Research Practices), 26-37.
 
-Osborne, S., Benveniste, T., Rigney, L., Disbray, S., & Guenther, J. (2018). Mapping boarding school opportunities for Aboriginal students from the Central Land Council region of Northern Territory. Australian Journal of Indigenous Education, 1-17. doi:10.1017/jie.2018.1
+Osborne, S., Benveniste, T., Rigney, L., Disbray, S., & Guenther, J. (2018). Mapping boarding school opportunities for Aboriginal students from the Central Land Council region of Northern Territory. Australian Journal of Indigenous Education, 1-17.
 
-Osborne, S., & Guenther, J. (2013). Red dirt thinking on aspiration and success. The Australian Journal of Indigenous Education, 42(Special Issue 02), 88-99. doi:10.1017/jie.2013.17
+Osborne, S., & Guenther, J. (2013). Red dirt thinking on aspiration and success. The Australian Journal of Indigenous Education, 42(Special Issue 02), 88-99.
 
 Osborne, S., & Guenther, J. (2013). Red dirt thinking on power, pedagogy and paradigms: Reframing the dialogue in remote Education The Australian Journal of Indigenous Education, 42(Special Issue 02), 111-122. doi:10.1017/jie.2013.19
 
-Osborne, S., Guenther, J., King, L., Lester, K., Ken, S., & Lester, R. (2018). Centring Anangu Voices: A research project exploring how Nyangatjatjara College might better strengthen Anangu aspirations through education. Retrieved from Alice Springs: [http://www.nintione.com.au/resource/NR005_CentringAnanguVoices.pdf](http://www.nintione.com.au/resource/NR005_CentringAnanguVoices.pdf)
-
-Sam Osborne's 2017 [PhD thesis](https://github.com/RebeccaDefina/APY-children-language/blob/master/Osborne_2016-thesis.pdf) Staging standpoint dialogue in tristate education: privileging Anangu voices
+Osborne, S., Guenther, J., King, L., Lester, K., Ken, S., & Lester, R. (2018). [Centring Anangu Voices: A research project exploring how Nyangatjatjara College might better strengthen Anangu aspirations through education] (http://www.nintione.com.au/resource/NR005_CentringAnanguVoices.pdf)
 
 The At the Heart of Learning papers:
 Sam Osborné's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/The%20trouble%20with%20hearing.pdf) Putuna kulini: The trouble with “hearing”
