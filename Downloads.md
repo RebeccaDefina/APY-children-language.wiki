@@ -15,11 +15,8 @@ Sam Osborne's 2015 [paper](https://github.com/RebeccaDefina/APY-children-languag
 
 The At the Heart of Learning papers:
 Sam Osborné's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/The%20trouble%20with%20hearing.pdf) Putuna kulini: The trouble with “hearing”
-
 Makinti Minutjukur and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/From%20cultural%20devastation%20to%20cultural%20reinvention.pdf) Witulya mulapa nganana mantjintjaku: From cultural devastation to cultural re- invention
-
 Katrina Tjitayi and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Held%20in%20our%20spirit.pdf) Kurunta kanyintja: Holding knowledge in our spirit
-
 Rueben Burton and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Imagining%20the%20future.pdf) Kuranyu-kutu nyakula nyaan nyanganyi? Imagining the future
 
 **Previous reports and strategy documents**
