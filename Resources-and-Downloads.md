@@ -12,7 +12,7 @@ Guenther, J., Disbray, S., & Osborne, S. (2014). Digging up the (red) dirt on ed
 
 Guenther, J., Disbray, S., & Osborne, S. (2015). Building on ‘Red Dirt’ Perspectives: What counts as important for remote education? Australian Journal of Indigenous Education, 44(2), 194-206. doi:10.1017/jie.2015.20
 
-Guenther, J., Disbray, S., & Osborne, S. (2016). Red dirt education: a compilation of learnings from the Remote Education Systems project. In. Retrieved from http://www.crc-rep.com.au/resource/RedDirtEducation_CompilationLearningsRES_EBook.pdf
+Guenther, J., Disbray, S., & Osborne, S. (2016). Red dirt education: a compilation of learnings from the Remote Education Systems project. Retrieved from http://www.crc-rep.com.au/resource/RedDirtEducation_CompilationLearningsRES_EBook.pdf
 
 Guenther, J., Disbray, S., & Osborne, S. (2018). "It's just teasing": Responding to conflict in remote Australian schools. In P. Slee, G. Skrzypiec, & C. Cefai (Eds.), Child and adolescent well-being and violence prevention in schools (pp. 118-128): Routledge.
 
