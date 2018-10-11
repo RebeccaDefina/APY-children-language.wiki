@@ -1,8 +1,9 @@
 The full collection of downloads can be found [here](https://github.com/RebeccaDefina/APY-children-language)
 
-Please feel free to add more material here (or email rebecca.defina@unimelb.edu.au if you would like her to add it for you). Also please let us know if you would like something removed from this collection
+_Please feel free to add more material here (or email rebecca.defina@unimelb.edu.au if you would like her to add it for you). Also please let us know if you would like something removed from this collection_
 
-_Articles_
+**Articles**
+
 Katrina Tjitayi and Sandra Lewis's 2011 [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Tjitayi-Lewis_2011_children-Ernabella.pdf) Envisioning Lives at Ernabella
 
 Karina Lester et al's 2013 [Red Dirt Curriculum: Re-imagining Remote Education](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lester-etal_2013_Red-dirt-curriculum.pdf)
@@ -21,7 +22,8 @@ Katrina Tjitayi and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-c
 
 Rueben Burton and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Imagining%20the%20future.pdf) Kuranyu-kutu nyakula nyaan nyanganyi? Imagining the future
 
-_Previous reports and strategy documents_
+**Previous reports and strategy documents**
+
 [APY Lands: Tjungungku Kuranyukutu Palyantjaku’s communication strategy](https://github.com/RebeccaDefina/APY-children-language/blob/master/APY%20Lands_%20Tjungungku%20Kuranyukutu%20Palyantjaku%E2%80%99s%20communication%20strategy.pdf)
 
 Tess Lea et al's 2008 [report](https://github.com/RebeccaDefina/APY-children-language/blob/master/Lea-etal_2008_Anangu-education.pdf) Excellence or exit: Ensuring Anangu futures through education 
@@ -30,7 +32,8 @@ Tess Lea et al's 2008 [report](https://github.com/RebeccaDefina/APY-children-lan
 
 [DECD 2013 Report to Anangu Schools Model Development Reference Group](https://github.com/RebeccaDefina/APY-children-language/blob/master/DECD-report_2013.pdf)
 
-_Current programme information_
+**Current programme information**
+
 [PYEC Philosophy statement for Early Childhood 2012](https://github.com/RebeccaDefina/APY-children-language/blob/master/PYEC%20Philosophy%20Statement%20for%20Early%20Childhood%202012.pdf)
 
 [DECD Anangu Children & Family Centres](https://github.com/RebeccaDefina/APY-children-language/blob/master/Child%20and%20Family%20Centres.pdf)
@@ -39,7 +42,8 @@ _Current programme information_
 
 [DECD Oral language agreement Early Childhood](https://github.com/RebeccaDefina/APY-children-language/blob/master/Oral%20language%20agreement%20brochure%20DRAFT.pdf)
 
-_General background resources_
+**General background resources**
+
 Cliff Goddard's [Grammar of Yankunytjatjara](https://github.com/RebeccaDefina/APY-children-language/blob/master/Goddard_1985_Yankunytjatjara-Grammar.pdf)
 
 David Rose's [Functional Grammar style grammar of Pitjantjatjara](https://github.com/RebeccaDefina/APY-children-language/blob/master/Rose_2001_Pitjantjatjatjara-Functional-Grammar.pdf)
@@ -50,12 +54,14 @@ Sam Osborne's 2016 [PhD thesis](https://github.com/RebeccaDefina/APY-children-la
 
 Carmel O'Shannessy and Samantha Disbray's [presentation](https://github.com/RebeccaDefina/APY-children-language/blob/master/Warlpiri-language-programs_OShannessy-Disbray.pptx) on Warlpiri bilingual school programs
 
-_Videos_
+**Videos**
+
 Sam Osborne [lecture](http://www.unisa.edu.au/Education-Arts-and-Social-Sciences/school-of-education/News-and-Events/Events1/PowerandPedagogy/) on Power and Pedagogy in remote Aboriginal and Torres Strait Islander education- why families and communities matter in pursuing educational justice
 
 Karina Lester and Sam Osborne's [lecture](https://arts.unimelb.edu.au/indiglang/ruil-in-action/public-lectures) Our Languages Matter, Kulinin? at the Research Unit for Indigenous Languages, the University of Melbourne November 2017
 
-_Resources_
+**Resources**
+
 Carmel O'Shannessy's [collection](http://www-personal.umich.edu/~carmelos/methodologies.html) of picture books
 
 [WePublish app](http://wepublish.net.au/wepublish-app/) for making small books you can cut and fold
