@@ -1,6 +1,15 @@
-The full collection of downloads can be found [here](https://github.com/RebeccaDefina/APY-children-language)
-
 _Please feel free to add more material here (or email rebecca.defina@unimelb.edu.au if you would like her to add it for you). Also please let us know if you would like something removed from this collection_
+Note: some links to papers are still pending approval. Links will be added as they become available.
+
+**Resources**
+
+Carmel O'Shannessy's [collection of picture books](http://www-personal.umich.edu/~carmelos/methodologies.html) 
+
+[WePublish app](http://wepublish.net.au/wepublish-app/) for making small books you can cut and fold
+
+[Living Archive of Australian Languages](https://livingarchive.cdu.edu.au/) an archive of books from bilingual education programs around the Northern Territory, including many Pitjantjatjara books
+
+[Keyboard](http://www.ausil.org.au/node/3719) for typing underlined letters 
 
 **Articles**
 
@@ -55,13 +64,13 @@ Osborne, S., & Guenther, J. (2013). Red dirt thinking on power, pedagogy and par
 Osborne, S., Guenther, J., King, L., Lester, K., Ken, S., & Lester, R. (2018). [Centring Anangu Voices: A research project exploring how Nyangatjatjara College might better strengthen Anangu aspirations through education] (http://www.nintione.com.au/resource/NR005_CentringAnanguVoices.pdf)
 
 The At the Heart of Learning papers:
-Sam Osborné's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/The%20trouble%20with%20hearing.pdf) Putuna kulini: The trouble with “hearing”
+Sam Osborné's paper Putuna kulini: The trouble with “hearing”
 
-Makinti Minutjukur and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/From%20cultural%20devastation%20to%20cultural%20reinvention.pdf) Witulya mulapa nganana mantjintjaku: From cultural devastation to cultural re- invention
+Makinti Minutjukur and Sam Osborne's paper Witulya mulapa nganana mantjintjaku: From cultural devastation to cultural re- invention
 
-Katrina Tjitayi and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Held%20in%20our%20spirit.pdf) Kurunta kanyintja: Holding knowledge in our spirit
+Katrina Tjitayi and Sam Osborne's paper Kurunta kanyintja: Holding knowledge in our spirit
 
-Rueben Burton and Sam Osborne's [paper](https://github.com/RebeccaDefina/APY-children-language/blob/master/Imagining%20the%20future.pdf) Kuranyu-kutu nyakula nyaan nyanganyi? Imagining the future
+Rueben Burton and Sam Osborne's paper Kuranyu-kutu nyakula nyaan nyanganyi? Imagining the future
 
 **Previous reports and strategy documents**
 
@@ -102,11 +111,3 @@ Minutjukur, M. (2014). Focus on development initiative. [Key Forum Address, Garm
 Sam Osborne [lecture](http://www.unisa.edu.au/Education-Arts-and-Social-Sciences/school-of-education/News-and-Events/Events1/PowerandPedagogy/) on Power and Pedagogy in remote Aboriginal and Torres Strait Islander education- why families and communities matter in pursuing educational justice
 
 Karina Lester and Sam Osborne's [lecture](https://arts.unimelb.edu.au/indiglang/ruil-in-action/public-lectures) Our Languages Matter, Kulinin? at the Research Unit for Indigenous Languages, the University of Melbourne November 2017
-
-**Resources**
-
-Carmel O'Shannessy's [collection of picture books](http://www-personal.umich.edu/~carmelos/methodologies.html) 
-
-[WePublish app](http://wepublish.net.au/wepublish-app/) for making small books you can cut and fold
-
-[Living Archive of Australian Languages](https://livingarchive.cdu.edu.au/) an archive of books from bilingual education programs around the Northern Territory, including many Pitjantjatjara books
