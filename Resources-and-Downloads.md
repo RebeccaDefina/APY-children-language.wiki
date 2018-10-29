@@ -3,13 +3,13 @@ Note: some links to papers are still pending approval. Links will be added as th
 
 **Resources**
 
-Carmel O'Shannessy's [collection of picture books](http://www-personal.umich.edu/~carmelos/methodologies.html) 
-
 [WePublish app](http://wepublish.net.au/wepublish-app/) for making small books you can cut and fold
 
 [Living Archive of Australian Languages](https://livingarchive.cdu.edu.au/) an archive of books from bilingual education programs around the Northern Territory, including many Pitjantjatjara books
 
 [Keyboard](http://www.ausil.org.au/node/3719) for typing underlined letters 
+
+Carmel O'Shannessy's [collection of picture books](http://www-personal.umich.edu/~carmelos/methodologies.html) 
 
 **Articles**
 
